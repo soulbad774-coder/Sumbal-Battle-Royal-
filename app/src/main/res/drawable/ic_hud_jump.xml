@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Tactical leaping figure + upward arc -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14.5,4.5A2,2 0 1,1 10.5,4.5A2,2 0 1,1 14.5,4.5ZM8.5,11.5L11.5,8.2L15.2,9.2L17.8,6.8L19.2,8.2L16,11.2L13.5,10.6L12.2,13.2L16.5,16.5L15.1,18.2L10.8,14.8L8.2,18.5L6.3,17.2L9.5,12.5L7.3,11.8L5.5,13.8L4,12.4L6.8,9.4L8.5,11.5ZM5,20H19V22H5V20Z" />
+</vector>

@@ -1,0 +1,26 @@
+{
+  "gameName": "SUMBAL BATTLE ROYALE",
+  "mapRadiusMeters": 1000.0,
+  "mapDiameterMeters": 2000.0,
+  "playableAreaSqKm": 3.14159,
+  "unitScale": "1 unit = 1 metre",
+  "northAxis": "+Z",
+  "eastAxis": "+X",
+  "maxPlayers": 50,
+  "targetBuildingCount": 750,
+  "characterPhysics": {
+    "heightMeters": 1.8,
+    "weightKg": 75.0,
+    "collisionRadiusMeters": 0.35,
+    "crouchHeightMeters": 1.15,
+    "proneHeightMeters": 0.45,
+    "walkSpeedMps": 2.2,
+    "runSpeedMps": 4.5,
+    "sprintSpeedMps": 6.5,
+    "crouchSpeedMps": 1.5,
+    "proneSpeedMps": 0.8,
+    "swimSpeedMps": 1.5,
+    "jumpHeightMeters": 1.1,
+    "gravityMps2": 9.81
+  }
+}

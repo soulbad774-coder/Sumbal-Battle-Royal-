@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Tactical open hand / pickup & interact -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10.5,3A1.25,1.25 0 0,1 11.75,4.25V11H12.75V2.75A1.25,1.25 0 0,1 14,1.5A1.25,1.25 0 0,1 15.25,2.75V11H16.25V4.75A1.25,1.25 0 0,1 17.5,3.5A1.25,1.25 0 0,1 18.75,4.75V14.5C18.75,18.64 15.39,22 11.25,22C8.32,22 5.79,20.32 4.55,17.87L2.68,14.13C2.36,13.49 2.66,12.71 3.33,12.46C3.9,12.24 4.55,12.49 4.86,13.02L6.75,16.25V6.75A1.25,1.25 0 0,1 8,5.5A1.25,1.25 0 0,1 9.25,6.75V11H10.25V4.25A1.25,1.25 0 0,1 10.5,3Z" />
+</vector>

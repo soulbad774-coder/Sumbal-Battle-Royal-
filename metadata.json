@@ -1,0 +1,6 @@
+{
+  "name": "Sumbal Battle Royale",
+  "description": "Realistic 3D mobile battle royale shooter set in a 2km circular reconstruction of Sumbal, Kashmir with vehicles, weapons, team modes, offline bots, LAN/Bluetooth, and online multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

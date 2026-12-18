@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Bullet + muzzle burst icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14.5,3L18,3L18,8.5C18,9.8 17.1,11 16.25,11.8L16.25,19L12.75,19L12.75,11.8C11.9,11 11,9.8 11,8.5L11,3L14.5,3ZM12.5,20.5L16.5,20.5L16.5,22L12.5,22ZM6.5,6L9,6L9,10.5C9,11.5 8.3,12.3 7.75,12.9L7.75,19L5.25,19L5.25,12.9C4.7,12.3 4,11.5 4,10.5L4,6L6.5,6ZM5,20.5L8,20.5L8,22L5,22Z" />
+</vector>

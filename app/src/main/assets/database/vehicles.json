@@ -1,0 +1,22 @@
+{
+  "vehicleTypes": [
+    {"type":"JEEP_4X4","displayName":"Kashmir 4x4 SUV","lengthMeters":4.5,"widthMeters":1.9,"heightMeters":1.8,"seats":4,"maxHp":1350,"maxSpeedMps":23.0},
+    {"type":"SEDAN","displayName":"Valley Sedan","lengthMeters":4.3,"widthMeters":1.8,"heightMeters":1.5,"seats":4,"maxHp":900,"maxSpeedMps":26.0},
+    {"type":"MOTORCYCLE","displayName":"Trail Moto","lengthMeters":2.1,"widthMeters":0.8,"heightMeters":1.2,"seats":2,"maxHp":550,"maxSpeedMps":31.0},
+    {"type":"CARGO_TRUCK","displayName":"Cargo Truck","lengthMeters":6.0,"widthMeters":2.3,"heightMeters":2.5,"seats":4,"maxHp":1900,"maxSpeedMps":18.0}
+  ],
+  "spawns": [
+    {"id":"veh_01","type":"JEEP_4X4","x":-275.0,"z":755.0,"yawDeg":130.0},
+    {"id":"veh_02","type":"SEDAN","x":-315.0,"z":780.0,"yawDeg":130.0},
+    {"id":"veh_03","type":"MOTORCYCLE","x":250.0,"z":240.0,"yawDeg":45.0},
+    {"id":"veh_04","type":"SEDAN","x":15.0,"z":15.0,"yawDeg":180.0},
+    {"id":"veh_05","type":"JEEP_4X4","x":670.0,"z":95.0,"yawDeg":120.0},
+    {"id":"veh_06","type":"CARGO_TRUCK","x":-760.0,"z":495.0,"yawDeg":90.0},
+    {"id":"veh_07","type":"MOTORCYCLE","x":880.0,"z":-220.0,"yawDeg":160.0},
+    {"id":"veh_08","type":"SEDAN","x":540.0,"z":-790.0,"yawDeg":35.0},
+    {"id":"veh_09","type":"JEEP_4X4","x":-455.0,"z":-665.0,"yawDeg":20.0},
+    {"id":"veh_10","type":"CARGO_TRUCK","x":835.0,"z":-75.0,"yawDeg":145.0},
+    {"id":"veh_11","type":"MOTORCYCLE","x":460.0,"z":365.0,"yawDeg":220.0},
+    {"id":"veh_12","type":"JEEP_4X4","x":-405.0,"z":330.0,"yawDeg":95.0}
+  ]
+}

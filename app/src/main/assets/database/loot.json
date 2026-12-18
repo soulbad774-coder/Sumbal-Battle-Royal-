@@ -1,0 +1,16 @@
+{
+  "categoryLootTables": [
+    {"category":"RESIDENTIAL_HOUSE","label":"Residential House","lootTable":"pistols_ammo_healing","majorInterior":true},
+    {"category":"GROCERY_RETAIL","label":"Grocery & Retail Shop","lootTable":"healing_basic_supplies","majorInterior":false},
+    {"category":"MIXED_USE","label":"Mixed-Use Building","lootTable":"mixed_equipment","majorInterior":true},
+    {"category":"FARMHOUSE_SHED","label":"Farmhouse / Orchard Shed","lootTable":"basic_weapons_supplies","majorInterior":false},
+    {"category":"EDUCATIONAL","label":"Educational Building","lootTable":"rifles_pistols_backpacks","majorInterior":true},
+    {"category":"MOSQUE_RELIGIOUS","label":"Mosque / Religious","lootTable":"healing_backpacks","majorInterior":true},
+    {"category":"WAREHOUSE_INDUSTRIAL","label":"Warehouse / Industrial","lootTable":"heavy_weapons_armour","majorInterior":true},
+    {"category":"HOTEL_RESTAURANT","label":"Hotel / Restaurant","lootTable":"mixed_equipment","majorInterior":true},
+    {"category":"HOSPITAL_PUBLIC","label":"Hospital / Public Service","lootTable":"medkits_weapons_armour","majorInterior":true},
+    {"category":"SPORTS_COMMUNITY","label":"Sports / Community","lootTable":"supplies_smg","majorInterior":false},
+    {"category":"ABANDONED","label":"Abandoned Building","lootTable":"basic_weapons_ammo","majorInterior":false},
+    {"category":"UTILITY","label":"Utility / Petrol / Watchtower","lootTable":"fuel_supplies_optics","majorInterior":false}
+  ]
+}

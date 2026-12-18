@@ -1,0 +1,129 @@
+{
+  "entities": {
+    "PlayerProfile": {
+      "title": "PlayerProfile",
+      "description": "Player progression, rank, cosmetics, and match stats",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID" },
+        "callsign": { "type": "string", "description": "Player in-game name" },
+        "playerTag": { "type": "string", "description": "Unique player ID tag (e.g. SBR-1234)" },
+        "level": { "type": "integer", "description": "Player level" },
+        "xp": { "type": "integer", "description": "Experience points" },
+        "rankPoints": { "type": "integer", "description": "Competitive rating" },
+        "rankTier": { "type": "string", "description": "Rank tier name" },
+        "kills": { "type": "integer", "description": "Total career eliminations" },
+        "wins": { "type": "integer", "description": "Total career victories" },
+        "matchesPlayed": { "type": "integer", "description": "Total matches played" },
+        "characterSkin": { "type": "string", "description": "Equipped character outfit ID" },
+        "weaponSkin": { "type": "string", "description": "Equipped weapon finish ID" },
+        "achievements": { "type": "array", "description": "Unlocked achievement IDs" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp" }
+      },
+      "required": [
+        "userId", "callsign", "playerTag", "level", "xp", "rankPoints", "rankTier",
+        "kills", "wins", "matchesPlayed", "characterSkin", "weaponSkin", "achievements",
+        "createdAt", "updatedAt"
+      ]
+    },
+    "MatchHistoryRecord": {
+      "title": "MatchHistoryRecord",
+      "description": "Completed match summary",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "mode": { "type": "string" },
+        "placement": { "type": "integer" },
+        "kills": { "type": "integer" },
+        "damage": { "type": "integer" },
+        "survivalSeconds": { "type": "integer" },
+        "xpEarned": { "type": "integer" },
+        "won": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "mode", "placement", "kills", "damage", "survivalSeconds", "xpEarned", "won", "createdAt"]
+    },
+    "FriendEntry": {
+      "title": "FriendEntry",
+      "description": "Friend record scoped to user",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "friendUid": { "type": "string" },
+        "friendCallsign": { "type": "string" },
+        "friendTag": { "type": "string" },
+        "friendRank": { "type": "string" },
+        "status": { "type": "string", "enum": ["FRIEND", "REQUESTED"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "friendUid", "friendCallsign", "friendTag", "friendRank", "status", "createdAt", "updatedAt"]
+    },
+    "MultiplayerRoom": {
+      "title": "MultiplayerRoom",
+      "description": "Online multiplayer match room",
+      "type": "object",
+      "properties": {
+        "hostUid": { "type": "string" },
+        "roomCode": { "type": "string" },
+        "mode": { "type": "string" },
+        "status": { "type": "string", "enum": ["LOBBY", "IN_GAME", "FINISHED"] },
+        "maxPlayers": { "type": "integer" },
+        "fillWithBots": { "type": "boolean" },
+        "memberUids": { "type": "array" },
+        "zoneRadius": { "type": "number" },
+        "zoneCenterX": { "type": "number" },
+        "zoneCenterZ": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "hostUid", "roomCode", "mode", "status", "maxPlayers", "fillWithBots",
+        "memberUids", "zoneRadius", "zoneCenterX", "zoneCenterZ", "createdAt", "updatedAt"
+      ]
+    },
+    "RoomParticipantState": {
+      "title": "RoomParticipantState",
+      "description": "Real-time player state inside an online multiplayer room",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "callsign": { "type": "string" },
+        "teamId": { "type": "integer" },
+        "posX": { "type": "number" },
+        "posY": { "type": "number" },
+        "posZ": { "type": "number" },
+        "yaw": { "type": "number" },
+        "hp": { "type": "integer" },
+        "alive": { "type": "boolean" },
+        "kills": { "type": "integer" },
+        "ready": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "callsign", "teamId", "posX", "posY", "posZ", "yaw", "hp", "alive", "kills", "ready", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/players/{userId}": {
+      "schema": { "$ref": "#/entities/PlayerProfile" },
+      "description": "Player career profiles and equipped skins"
+    },
+    "/users/{userId}/matchHistory/{matchId}": {
+      "schema": { "$ref": "#/entities/MatchHistoryRecord" },
+      "description": "User-scoped match history entries"
+    },
+    "/users/{userId}/friends/{friendId}": {
+      "schema": { "$ref": "#/entities/FriendEntry" },
+      "description": "User-scoped friends list"
+    },
+    "/rooms/{roomId}": {
+      "schema": { "$ref": "#/entities/MultiplayerRoom" },
+      "description": "Online multiplayer rooms"
+    },
+    "/rooms/{roomId}/participants/{participantUid}": {
+      "schema": { "$ref": "#/entities/RoomParticipantState" },
+      "description": "Synchronized player states inside a room"
+    }
+  }
+}
